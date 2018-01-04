@@ -27,7 +27,7 @@ TacowasaはWebブラウザで利用できるデジタルカンバンである。
 - QRコード表示 : 開発中の機能です。
 - **プロジェクト評価** : プロジェクト評価ダイアログを開きます。
 
-![board](https://user-images.githubusercontent.com/6027645/31056442-9461fa5e-a70c-11e7-8e53-bf3688c1d734.png)
+![board](https://user-images.githubusercontent.com/6027645/34557264-06c24058-f17d-11e7-8880-597c3d4d982e.png)
 
 ### タスクカード
 
